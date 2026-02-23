@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:w4/2_download_app/ui/screens/downloads/widgets/download_tile.dart';
 import '../../../main.dart';
 import '../../theme/theme.dart';
 import 'widgets/download_controler.dart';
@@ -39,6 +40,7 @@ class DownloadsScreen extends StatelessWidget {
           SizedBox(height: 50),
 
           // TODO - Add the Download tiles
+          ...controllers.map((controller) => DownloadTile(controller: controller)),
         ],
       ),
     );
