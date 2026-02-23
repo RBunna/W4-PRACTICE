@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../providers/theme_color_provider.dart';
+import '../../../main.dart';
 import '../../theme/theme.dart';
 import 'widgets/download_controler.dart';
 
@@ -24,7 +24,7 @@ class DownloadsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      color: currentThemeColor.backgroundColor,
+      color: globalThemeColorService.themeColor.backgroundColor,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
@@ -32,7 +32,7 @@ class DownloadsScreen extends StatelessWidget {
           Text(
             "Downloads",
             style: AppTextStyles.heading.copyWith(
-              color: currentThemeColor.color,
+              color: globalThemeColorService.themeColor.color,
             ),
           ),
 
